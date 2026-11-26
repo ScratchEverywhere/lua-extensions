@@ -1,0 +1,8 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ScratchEverywhere/seec/refs/heads/main/schema.json",
+  "core": false,
+  "id": "Encoding",
+  "name": "Encoding",
+  "description": "Encode and decode strings into their unicode numbers, base 64, or URLs.",
+  "permissions": []
+}

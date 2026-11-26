@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ScratchEverywhere/seec/refs/heads/main/schema.json",
+  "core": false,
+  "id": "jeremygamerTweening",
+  "name": "Tween",
+  "description": "Easing methods for smooth animations.",
+  "permissions": [
+    "runtime",
+    "update"
+  ]
+}

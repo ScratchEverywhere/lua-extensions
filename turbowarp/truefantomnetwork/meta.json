@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ScratchEverywhere/seec/refs/heads/main/schema.json",
+  "core": false,
+  "id": "truefantomnetwork",
+  "name": "Network",
+  "description": "Various blocks for interacting with the network.",
+  "permissions": [
+    "network"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ScratchEverywhere/seec/refs/heads/main/schema.json",
+  "core": false,
+  "id": "lmsData",
+  "name": "List Tools",
+  "description": "An assortment of new ways to interact with lists.",
+  "permissions": [
+    "runtime"
+  ]
+}

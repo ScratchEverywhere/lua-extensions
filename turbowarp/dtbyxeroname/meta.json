@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ScratchEverywhere/seec/refs/heads/main/schema.json",
+  "core": false,
+  "id": "dtbyxeroname",
+  "name": "Delta Time",
+  "description": "Precise delta timing blocks.",
+  "permissions": [
+    "update"
+  ]
+}

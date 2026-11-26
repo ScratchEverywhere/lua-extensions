@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ScratchEverywhere/seec/refs/heads/main/schema.json",
+  "core": false,
+  "id": "files",
+  "name": "Files",
+  "description": "Read and download files.",
+  "permissions": [
+    "localfs",
+    "network"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ScratchEverywhere/seec/refs/heads/main/schema.json",
+  "core": false,
+  "id": "localstorage",
+  "name": "Local Storage",
+  "description": "Store data persistently. Like cookies, but better.",
+  "permissions": [
+    "localfs"
+  ]
+}
